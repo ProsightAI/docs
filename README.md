@@ -12,9 +12,9 @@ This repository contains selected public documentation only.
 
 The public documentation covers:
 
-* Contactless physiological measurement
-* Measurement quality, confidence, labeling, and withholding
-* Human review and safety boundaries
+* What ProsightAI measures today, and what is in development
+* Getting a good reading
+* What it does not do, and what happens to your video
 
 ## Important
 
